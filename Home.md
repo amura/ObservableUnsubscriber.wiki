@@ -7,5 +7,5 @@ Usage inside the observable Subscribe method:
  			if(!_observers.Contains(observer))
  				 _observers.Add(observer);
  			return new ObservableUnsubscriber<IObserver<bool>>(_observers, observer);
- 	}
+ 	   }
 
